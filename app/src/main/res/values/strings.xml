@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HW1</string>
+    <string name="crash">BOOM!</string>
+    <string name="game_over">GAME OVER</string>
+</resources>
