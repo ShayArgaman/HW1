@@ -91,7 +91,6 @@ class MainActivity : AppCompatActivity() {
         handler.postDelayed(object : Runnable {
             override fun run() {
                 if (isGameRunning) {
-                    // בדיקת התנגשות לפני ההזזה נותנת "שלב נוסף" של תגובה
                     checkCollision()
                     moveRocksDown()
                     spawnRock()
@@ -117,7 +116,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun checkCollision() {
         val lastRowIndex = rocks[currentLane].size - 1
-        // אם יש סלע בשורה האחרונה (מול המכונית) בנתיב הנוכחי
+        // if there's a stone in the last row (from of the car) in the current lane
         if (rocks[currentLane][lastRowIndex].visibility == View.VISIBLE) {
             handleCrash()
         }
